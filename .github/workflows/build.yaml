@@ -44,7 +44,7 @@ jobs:
       - name: Set artifact file name
         id: zip-name
         shell: bash
-        # Set the archive name to repo name + "-fonts" e.g "radiocanadafonts-fonts.zip"
+        # Set the archive name to repo name + "-fonts" e.g "omniversifymaghribfont-fonts.zip"
         run: echo "ZIP_NAME=$(echo "$GITHUB_REPOSITORY" | awk -F '/' '{print $2}')-fonts" >> "$GITHUB_ENV"
 
       # If a new release is cut, use the release tag to auto-bump the source files

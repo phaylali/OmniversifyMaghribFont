@@ -1,0 +1,22 @@
+# Configuration for fontspector, used by `make test`.
+#
+# The opentype/family/unique_names check reads its name ID lists from
+# configuration; without this file it fails with "invalid-config".
+# The values below follow the OpenType spec and the check's rationale:
+#   - name IDs 3, 4, 6, 25 must be unique within a family
+#   - name ID pairs 1+2, 16+17, 21+22 must be unique within a family
+#
+# googlefonts/repo/dirname_matches_nameid_1 validates the layout of the
+# google/fonts repository: it requires each font to live in
+# ofl/<familyname-lowercase>/ inside that repo. This repository is the
+# upstream project repository, not the google/fonts repo — fonts are
+# published under fonts/ttf/ here and are moved to their canonical
+# google/fonts location by the onboarding process. The check therefore
+# cannot pass by construction and is excluded, the same way other
+# repo-layout checks are skipped for upstream repositories.
+
+exclude_checks = ["googlefonts/repo/dirname_matches_nameid_1"]
+
+["opentype/family/unique_names"]
+unique_name_ids = [3, 4, 6, 25]
+unique_name_id_pairs = [[1, 2], [16, 17], [21, 22]]
