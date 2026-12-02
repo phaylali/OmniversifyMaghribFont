@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="figuredash" format="2">
+  <advance width="556"/>
+  <unicode hex="2012"/>
+  <outline>
+    <contour>
+      <point x="470.896" y="68.9121" type="curve" smooth="yes"/>
+      <point x="487.968" y="67.124"/>
+      <point x="510.893" y="62.3916"/>
+      <point x="517.531" y="44.0645" type="curve" smooth="yes"/>
+      <point x="527.036" y="24.0117"/>
+      <point x="510.318" y="5.51074"/>
+      <point x="492.899" y="-2.30273" type="curve" smooth="yes"/>
+      <point x="470.746" y="-10.6123"/>
+      <point x="446.251" y="-9.35156"/>
+      <point x="422.905" y="-10.5771" type="curve" smooth="yes"/>
+      <point x="347.385" y="-11.3428"/>
+      <point x="271.862" y="-7.31348"/>
+      <point x="196.363" y="-10.7275" type="curve" smooth="yes"/>
+      <point x="161.681" y="-12.8711"/>
+      <point x="125.664" y="-11.9414"/>
+      <point x="92.6543" y="-24.1816" type="curve" smooth="yes"/>
+      <point x="71.9336" y="-31.9971"/>
+      <point x="44.1709" y="-38.8057"/>
+      <point x="26.7422" y="-20.7148" type="curve" smooth="yes"/>
+      <point x="15.0723" y="-6.88281"/>
+      <point x="18.6709" y="16.0176"/>
+      <point x="36.6094" y="22.6123" type="curve" smooth="yes"/>
+      <point x="70.0605" y="38.4756"/>
+      <point x="108.303" y="37.8955"/>
+      <point x="144.532" y="38.8691" type="curve" smooth="yes"/>
+      <point x="186.766" y="37.9541"/>
+      <point x="228.954" y="34.7588"/>
+      <point x="271.229" y="35.8936" type="curve" smooth="yes"/>
+      <point x="311.399" y="36.7344"/>
+      <point x="352.594" y="34.9941"/>
+      <point x="391.603" y="46.0879" type="curve"/>
+      <point x="415.98" y="59.1006"/>
+      <point x="442.879" y="69.2754"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.fontlab.hintData</key>
+      <dict>
+        <key>hhints</key>
+        <array>
+          <dict>
+            <key>position</key>
+            <integer>-11</integer>
+            <key>width</key>
+            <integer>50</integer>
+          </dict>
+          <dict>
+            <key>position</key>
+            <integer>-11</integer>
+            <key>width</key>
+            <integer>79</integer>
+          </dict>
+        </array>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

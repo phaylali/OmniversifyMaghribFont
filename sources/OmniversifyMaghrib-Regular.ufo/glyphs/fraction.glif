@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fraction" format="2">
+  <advance width="326"/>
+  <unicode hex="2044"/>
+  <outline>
+    <contour>
+      <point x="255.291" y="619" type="curve" smooth="yes"/>
+      <point x="264.966" y="618.482"/>
+      <point x="273.977" y="613.244"/>
+      <point x="280.992" y="606.83" type="curve" smooth="yes"/>
+      <point x="296.199" y="588.193"/>
+      <point x="289.226" y="561.966"/>
+      <point x="281.379" y="541.592" type="curve" smooth="yes"/>
+      <point x="254.094" y="470.642"/>
+      <point x="219.049" y="402.991"/>
+      <point x="188.92" y="333.239" type="curve" smooth="yes"/>
+      <point x="157.68" y="260.938"/>
+      <point x="122.884" y="189.926"/>
+      <point x="97.64" y="115.209" type="curve" smooth="yes"/>
+      <point x="87.562" y="91.2168"/>
+      <point x="92.199" y="63.9072"/>
+      <point x="80.798" y="40.4463" type="curve"/>
+      <point x="74.754" y="17.5117"/>
+      <point x="35.451" y="8.40918"/>
+      <point x="30.671" y="36.3213" type="curve" smooth="yes"/>
+      <point x="26.782" y="68.3291"/>
+      <point x="40.589" y="99.1113"/>
+      <point x="51.705" y="128.413" type="curve" smooth="yes"/>
+      <point x="102.319" y="240.972"/>
+      <point x="155.165" y="352.557"/>
+      <point x="204.224" y="465.827" type="curve" smooth="yes"/>
+      <point x="215.816" y="495.106"/>
+      <point x="234.927" y="527.402"/>
+      <point x="222.204" y="559.483" type="curve" smooth="yes"/>
+      <point x="214.301" y="583.018"/>
+      <point x="227.928" y="617.653"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.fontlab.hintData</key>
+      <dict>
+        <key>vhints</key>
+        <array>
+          <dict>
+            <key>position</key>
+            <integer>-129</integer>
+            <key>width</key>
+            <integer>50</integer>
+          </dict>
+        </array>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

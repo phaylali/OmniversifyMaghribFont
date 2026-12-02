@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dottedcircle" format="2">
+  <advance width="600"/>
+  <unicode hex="25CC"/>
+  <anchor x="300" y="567" name="top"/>
+  <anchor x="300" y="47" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="300" y="567" type="curve"/>
+      <point x="443.594" y="567"/>
+      <point x="560" y="450.594"/>
+      <point x="560" y="307" type="curve"/>
+      <point x="560" y="163.406"/>
+      <point x="443.594" y="47"/>
+      <point x="300" y="47" type="curve"/>
+      <point x="156.406" y="47"/>
+      <point x="40" y="163.406"/>
+      <point x="40" y="307" type="curve"/>
+      <point x="40" y="450.594"/>
+      <point x="156.406" y="567"/>
+    </contour>
+    <contour>
+      <point x="300" y="487" type="curve"/>
+      <point x="200.589" y="487"/>
+      <point x="120" y="406.411"/>
+      <point x="120" y="307" type="curve"/>
+      <point x="120" y="207.589"/>
+      <point x="200.589" y="127"/>
+      <point x="300" y="127" type="curve"/>
+      <point x="399.411" y="127"/>
+      <point x="480" y="207.589"/>
+      <point x="480" y="307" type="curve"/>
+      <point x="480" y="406.411"/>
+      <point x="399.411" y="487"/>
+    </contour>
+    <contour>
+      <point x="300" y="582" type="curve"/>
+      <point x="330.376" y="582"/>
+      <point x="355" y="557.376"/>
+      <point x="355" y="527" type="curve"/>
+      <point x="355" y="496.624"/>
+      <point x="330.376" y="472"/>
+      <point x="300" y="472" type="curve"/>
+      <point x="269.624" y="472"/>
+      <point x="245" y="496.624"/>
+      <point x="245" y="527" type="curve"/>
+      <point x="245" y="557.376"/>
+      <point x="269.624" y="582"/>
+    </contour>
+  </outline>
+</glyph>
