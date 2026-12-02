@@ -1,101 +1,127 @@
-## Setting up your font
+# Omniversify Maghrib
 
-### New repositories
+[![][Fontspector]](https://phaylali.github.io/OmniversifyMaghribFont/fontspector/fontspector-report.html)
+[![][OpenType]](https://phaylali.github.io/OmniversifyMaghribFont/fontspector/fontspector-report.html)
+[![][Universal]](https://phaylali.github.io/OmniversifyMaghribFont/fontspector/fontspector-report.html)
+[![][Google Fonts]](https://phaylali.github.io/OmniversifyMaghribFont/fontspector/fontspector-report.html)
+[![][Glyphset]](https://phaylali.github.io/OmniversifyMaghribFont/fontspector/fontspector-report.html)
 
-1. Hit the green button above ("Use this template") to create your own repository.
+[Fontspector]: https://img.shields.io/endpoint?url=https%3A%2F%2Fphaylali.github.io%2FOmniversifyMaghribFont%2Fbadges%2FFontspectorQA.json
+[OpenType]: https://img.shields.io/endpoint?url=https%3A%2F%2Fphaylali.github.io%2FOmniversifyMaghribFont%2Fbadges%2FOpentypeSpecificationChecks.json
+[Universal]: https://img.shields.io/endpoint?url=https%3A%2F%2Fphaylali.github.io%2FOmniversifyMaghribFont%2Fbadges%2FUniversalProfileChecks.json
+[Google Fonts]: https://img.shields.io/endpoint?url=https%3A%2F%2Fphaylali.github.io%2FOmniversifyMaghribFont%2Fbadges%2FFontFileChecks.json
+[Glyphset]: https://img.shields.io/endpoint?url=https%3A%2F%2Fphaylali.github.io%2FOmniversifyMaghribFont%2Fbadges%2FGlyphsetChecks.json
 
-2. Clone the repository, and replace the font sources in the `sources` directory with your own font sources. These sources may be either in Glyphs format or UFO/Designspace formats.\
-   \
-   Unlike many open source distributors, Google Fonts is **curated**. Fonts shipped to the platform have to match the [Google Fonts Specifications](https://github.com/googlefonts/gf-docs/tree/main/Spec). Please read them carefully.\
-   \
-   _(The sample font provided in this template is [Radio Canada](https://github.com/googlefonts/radiocanadadisplay/) by Charles Daoud, Etienne Aubert Bonn, Alexandre Saumier Demers and contributors.)_
+**Omniversify Maghrib** is a modern multilingual typeface that bridges cultures
+and scripts: it combines Latin, Arabic (Maghrebi) and Tamazight (Tifinagh) in a
+single, cohesive family. Inspired by the architectural and calligraphic heritage
+of Morocco, it aims for a "Moroccan Luxury" aesthetic — legible and elegant
+across diverse linguistic landscapes.
 
-3. Then reference the sources in the file `sources/config.yaml`, as well as making any other changes you would like to make based on the instructions in the [Google Fonts Builder documentation](https://github.com/googlefonts/gftools/blob/main/Lib/gftools/builder/__init__.py).
+![Omniversify Maghrib specimen](documentation/showcase.png)
 
-4. Add yourself to the `AUTHORS.txt` and `CONTRIBUTORS.txt` files.
+## Supported scripts
 
-5. Fill out `documentation/ARTICLE.en_us.html` with a description of your font.
+- **Latin** — modern, clean and highly legible, designed to complement the
+  organic flow of Arabic and the geometric precision of Tifinagh.
+- **Arabic (Maghrebi)** — dedicated to the traditional Moroccan Maghrebi
+  script, with its distinctive roundness and diacritic placement, optimised for
+  modern digital displays without losing its calligraphic soul.
+- **Tifinagh** — honouring the ancestral script of North Africa, with a balance
+  of geometric tradition and modern clarity.
 
-6. Rewrite this Readme file according to the recommendations in the [Google Fonts Guide](https://googlefonts.github.io/gf-guide/readmefile.html).
+## Key features
 
-7. Add and commit these files to git.
+- Harmonious multi-script design: consistent weight and optical balance across
+  all three scripts.
+- OpenType mark positioning (`mark`, `mkmk`) for Arabic diacritics and Latin
+  combining accents, plus kerning for all three scripts.
+- Moroccan aesthetic: subtle nods to Moroccan artistry and geometry.
 
-8. **At the command line, run `make customize` to ensure that all the paths and URLs in your project are correct**. This will also push your changes to GitHub.
+### Character sets
 
-9. **Set up your GitHub pages site**: go to your repository's Settings > Pages and ensure that the Build and deployment "Source" drop-down is set to "GitHub Actions". (Any preexisting Actions jobs can be re-run to publish now, or the deployment triggered also manually from the Actions tab. Subsequent commits will publish the proofs and QA results automatically.)
-
-10. If GitHub Actions has successfully built the family, you will find the font binaries in the Actions tab. The official GitHub Actions documentation provides further [information](https://docs.github.com/en/actions/managing-workflow-runs/downloading-workflow-artifacts).
-
-### Updating a repository
-
-1. To update your font repository to bring in the latest best-practices from the Google Fonts Project Template, run `make update-project-template` from the command line. This requires the `node` Javascript engine to be installed; if you don't have that already, [follow these instructions](https://nodejs.org/en/download/package-manager#macos) to install on your platform.
-
-2. To update the Python build chain which builds your fonts, run `make update` and `git add`/`git commit` the new `requirements.txt`.
-
-## More things to do
-
-- `CustomFilter_GF_Latin_All.plist` in `sources` is practical if you use GlyphsApp, you can remove it otherwise. Placed in the same directory as the your `.glyphs` file, it will allow Glyphs to display a filter list for all GF Latin glyphsets in app. To make sure your font supports the minimal set required by Google Fonts, look at the `GF_Latin_Core` filter list. Find other glyphsets and list formats for different software in [GF Glyphsets repository](https://github.com/googlefonts/glyphsets/tree/main/GF_glyphsets).
-
-- Once you are happy with your font, add promotional assets in the documentation directory. Make it different from the pic you use in this README. You can get inspired by existing @googlefonts posts as: https://x.com/googlefonts/status/1415562928657416192.
-
-- Google Fonts uses GitHub Releases to manage font families. If you feel your font project has hit a milestone, you must create a new release for it. In order to do this, go to the releases page and hit the "Draft a new release" button. You must provide a tag number and title which can only be a decimal number e.g. `0.100`, `1.000` etc. For the body text, mention what has changed since the last release. Once you are done, hit the "Publish release" button. Here is an example which fulfills the requirements, https://github.com/m4rc1e/test-ufr-family/releases/tag/2.019. For more info regarding GitHub release, please see the official GitHub Release [documentation](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository). **Please note that GitHub Actions must be able to build the fonts before you can make a release. Once you have made a release, the fonts and tests assets will be attached to the release automatically. This may take a while since the fonts and tests will be built from scratch so please be patient.**
-
----
-
-# My Font
-
-[![][Fontspector]](https://googlefonts.github.io/googlefonts-project-template/fontspector/fontspector-report.html)
-[![][OpenType]](https://googlefonts.github.io/googlefonts-project-template/fontspector/fontspector-report.html)
-[![][Universal]](https://googlefonts.github.io/googlefonts-project-template/fontspector/fontspector-report.html)
-[![][Google Fonts]](https://googlefonts.github.io/googlefonts-project-template/fontspector/fontspector-report.html)
-[![][Glyphset]](https://googlefonts.github.io/googlefonts-project-template/fontspector/fontspector-report.html)
-
-[Fontspector]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FFontspectorQA.json
-[OpenType]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FOpentypeSpecificationChecks.json
-[Universal]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FUniversalProfileChecks.json
-[Google Fonts]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FFontFileChecks.json
-[Outline Correctness]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FOutlineCorrectnessChecks.json
-[Glyphset]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FGlyphsetChecks.json
-
-Description of your font goes here. We recommend to start with a very short presentation line (the kind you would use on twitter to present your project for example), and then add as much details as necesary :-) Origin of the project, idea of usage, concept of creation… but also number of masters, axes, character sets, etc.
-
-Don't hesitate to create images!
-
-![Sample Image](documentation/image1.png)
-![Sample Image](documentation/image2.png)
+| Latin | Arabic | Tifinagh |
+| --- | --- | --- |
+| ![Latin](documentation/ascii_charset.png) | ![Arabic](documentation/arabic_charset.png) | ![Tifinagh](documentation/tifinagh_charset.png) |
 
 ## About
 
-Description of you and/or organisation goes here.
+Omniversify is an open-source project by [Omniversify](https://omniversify.com),
+made by Moroccans, for the Omniverse. The project has been created and is
+maintained with the assistance of AI tools, which is hereby disclosed as
+required by the Google Fonts submission requirements.
 
 ## Building
 
-Fonts are built automatically by GitHub Actions — take a look in the "Actions" tab for the latest build.
+Fonts are built automatically by GitHub Actions — take a look in the "Actions"
+tab for the latest build.
 
 If you want to build fonts manually on your own computer:
 
-- `make build` will produce font files.
-- `make test` will run [Fontspector](https://fonttools.github.io/fontspector/)'s quality assurance tests.
+- `make build` will produce font files in the `fonts/` directory.
+- `make test` will run [Fontspector](https://fonttools.github.io/fontspector/)'s
+  quality assurance tests.
 - `make proof` will generate HTML proof files.
 
-The proof files and QA tests are also available automatically via GitHub Actions — look at `https://yourname.github.io/your-font-repository-name`.
+The proof files and QA tests are also available automatically via GitHub Actions
+— look at `https://phaylali.github.io/OmniversifyMaghribFont`.
+
+## Repository layout
+
+```text
+OmniversifyMaghribFont/
+├── sources/                 # Font source (UFO) and build configuration
+│   ├── OmniversifyMaghrib-Regular.ufo
+│   └── config.yaml
+├── documentation/           # Article, specimens and character-set images
+├── scripts/                 # Repository helper scripts
+├── .github/workflows/       # CI: build, QA proofs, GitHub Pages
+├── AUTHORS.txt              # Copyright authors
+├── CONTRIBUTORS.txt         # Contributors who are not copyright authors
+└── OFL.txt                  # SIL Open Font License 1.1
+```
+
+This repository structure follows the
+[Google Fonts preferred upstream repository structure](https://googlefonts.github.io/gf-guide/upstream.html),
+based on the [Google Fonts Project Template](https://github.com/googlefonts/googlefonts-project-template).
 
 ## Changelog
 
-When you update your font (new version or new release), please report all notable changes here, with a date.
-[Font Versioning](https://github.com/googlefonts/gf-docs/tree/main/Spec#font-versioning) is based on semver.
-Changelog example:
+When you update your font (new version or new release), please report all
+notable changes here, with a date.
+[Font Versioning](https://github.com/googlefonts/gf-docs/tree/main/Spec#font-versioning)
+is based on semver.
 
-**26 May 2021. Version 2.13**
+**2 December 2026. Version 2.000**
 
-- MAJOR Font turned to a variable font.
-- SIGNIFICANT New Stylistic sets added.
+- Repository restructured for Google Fonts submission (project template
+  layout, buildable UFO source, CI).
+- Family renamed to **Omniversify Maghrib** for clear menu naming.
+- Arabic positional shaping completed: presentation-form glyphs for
+  Heh Goal (U+FBA6–FBA9), Farsi Yeh (U+FBFC–FBFF), Alef Maksura
+  (U+FBE8/FBE9) and Yeh Barree (U+06D2, U+FBAE/FBAF) with matching
+  mark anchors and GDEF classes.
+- Quality assurance runs clean in Fontbakery and Fontspector, with the
+  single known exception of the Google Fonts Latin glyph-coverage gap
+  (tracked as future design work).
 
 ## License
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
-This license is available with a FAQ at https://openfontlicense.org
+This license is in this repo OFL.txt and is also available with a FAQ at:
+https://openfontlicense.org
 
-## Repository Layout
+## Credits
 
-This font repository structure is inspired by [Unified Font Repository v0.3](https://github.com/unified-font-repository/Unified-Font-Repository), modified for the Google Fonts workflow.
+Special thanks to **IRCAM** (Institut Royal de la Culture Amazighe) for their
+pioneering work standardising and digitising the Tifinagh script, to the
+open-source fonts that served as technical references (Noto Sans Arabic,
+Noto Sans Tifinagh, Cairo, Roboto, Tajawal), to **Achamel Soft** (Maghribi
+Assile), **Bouazzi**, **Samir Khouaja** and **The ArabSwells** community for
+Maghribi references, and to [fontamin](https://github.com/fontamin/AutoMark)
+for the AutoMark script used to generate Arabic mark-positioning lookups.
+
+Portions of the Arabic presentation forms (Heh Goal and Yeh Barree) are
+derived from **Noto Naskh Arabic**, Copyright The Noto Project Authors
+(https://github.com/notofonts/arabic), licensed under the SIL Open Font
+License, Version 1.1.

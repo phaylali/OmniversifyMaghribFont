@@ -1,1 +1,7 @@
-The images in this repository are licensed under the CC https://creativecommons.org/licenses/by-sa/4.0/
+The images in this repository (specimen and character-set screenshots) were
+created for the Omniversify Maghrib project and are licensed under the
+Creative Commons Attribution-ShareAlike 4.0 license:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The font software itself is licensed under the SIL Open Font License 1.1 —
+see OFL.txt.
